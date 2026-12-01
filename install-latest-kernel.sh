@@ -19,7 +19,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-REPO = "yzu1103309/Linux-t35-Project01"
+REPO = "yzu1103309/Linux-t35-Project02"
 PREFIX = "5.15.135-t35-v"
 TAG_RE = re.compile(r"^5\.15\.135-t35-v([0-9]+)$")
 HEADERS = {"Accept": "application/vnd.github+json", "User-Agent": "t35-kernel-installer/1.0"}
