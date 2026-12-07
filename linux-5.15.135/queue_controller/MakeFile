@@ -1,0 +1,1 @@
+obj-y := queue_controller.o

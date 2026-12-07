@@ -1,1 +1,0 @@
-obj-y := get_pa.o
