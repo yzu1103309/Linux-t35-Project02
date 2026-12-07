@@ -16,23 +16,23 @@ static wait_queue_head_t wait_queue[3];
 
 SYSCALL_DEFINE1(enter_wait_queue, int, queue_id)
 {
-    return;
+    return 0;
 }
 
 
 SYSCALL_DEFINE1(clean_wait_queue, int, queue_id)
 {
-    return;
+    return 0;
 }
 
 SYSCALL_DEFINE1(get_wait_queue_stats, struct my_queue_stats __user *, stats)
 {
-    return;
+    return 0;
 }
 
 SYSCALL_DEFINE1(my_get_thread_kernel_info, void __user *, user_buf)
 {
-    return;
+    return 0;
 }
 
 
