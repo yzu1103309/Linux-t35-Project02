@@ -153,6 +153,7 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           KERNEL_RELEASE: ${{ needs.build-kernel.outputs.kernel_release }}
         run: |
           set -euo pipefail
